@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,430 +8,649 @@
     <link rel="stylesheet" href="css/style.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
 
-<header class="navbar">
-    <a href="#" class="logo">
-        <span class="logo-icon">🌱</span>
-        <span>Krushi<span class="green">Mitra</span></span>
-    </a>
+    <header class="navbar">
+        <a href="#" class="logo">
+            <span class="logo-icon">🌱</span>
+            <span>Krushi<span class="green">Mitra</span></span>
+        </a>
 
-    <nav class="nav-links">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#crop-library">Crops</a>
-        <a href="#services">Services</a>
-        <a href="#contact">Contact</a>
-        <a href="#dashboard">Dashboard</a>
-        <a href="#crop-advisor">Smart Advisor</a>
-    </nav>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#crop-library">Crops</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#crop-advisor">Smart Advisor</a>
+            <a href="#" id="openPlantHealth">Plant Health</a>
+        </nav>
 
-    <div class="nav-actions">
-        <select id="languageSelect" aria-label="Select language">
-            <option value="en">English</option>
-            <option value="mr">मराठी</option>
-        </select>
-        <a href="#services" class="nav-button">Explore Portal</a>
-    </div>
-
-    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
-</header>
-
-<main>
-    <!-- HERO SECTION -->
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <span class="tag">🌿 Empowering Sangamner Farmers</span>
-
-            <h1>
-                Smart Farming.<br>
-                <span>Better Tomorrow.</span>
-            </h1>
-
-            <p class="hero-marathi">शेतीची माहिती, प्रगतीची साथ!</p>
-
-            <p class="hero-description">
-                Your digital agriculture companion. Discover crop
-                information, smart farming techniques, market updates
-                and agricultural resources – all in one place.
-            </p>
-
-            <div class="hero-buttons">
-                <a href="#services" class="primary-btn">Explore Services →</a>
-                <a href="#about" class="secondary-btn">Know More</a>
-            </div>
-
-            <div class="hero-location">
-                📍 Sangamner, Ahilyanagar, Maharashtra
-            </div>
+        <div class="nav-actions">
+            
+            <a href="#services" class="nav-button">Explore Portal</a>
         </div>
 
-        <div class="hero-image">
-            <div class="image-card">
-                <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1000"
-                     alt="Beautiful green agricultural field">
-            </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    </header>
 
-            <div class="floating-card">
-                <span>🌾</span>
-                <div>
-                    <strong>Grow Smart</strong>
-                    <small>Farm Better, Live Better</small>
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="tag">🌿 Empowering Sangamner Farmers</span>
+
+                <h1>
+                    Smart Farming.<br>
+                    <span>Better Tomorrow.</span>
+                </h1>
+
+                <p class="hero-marathi">शेतीची माहिती, प्रगतीची साथ!</p>
+
+                <p class="hero-description">
+                    Your digital agriculture companion. Discover crop
+                    information, smart farming techniques, market updates
+                    and agricultural resources – all in one place.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#services" class="primary-btn">Explore Services →</a>
+                    <a href="#about" class="secondary-btn">Know More</a>
+                </div>
+
+                <div class="hero-location">
+                    📍 Sangamner, Ahilyanagar, Maharashtra
                 </div>
             </div>
-        </div>
-    </section>
 
-    <!-- ABOUT / QUICK INFORMATION -->
-    <section class="quick-info" id="about">
-        <div class="section-heading">
-            <span class="tag">ABOUT OUR REGION</span>
-            <h2>Agriculture of <span>Sangamner</span></h2>
-            <p>Local agricultural knowledge for a better farming future.</p>
-        </div>
+            <div class="hero-image">
+                <div class="image-card">
+                    <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1000"
+                        alt="Beautiful green agricultural field">
+                </div>
 
-        <div class="info-grid">
-            <div class="info-card">
-                <span>📍</span>
-                <h3>Our Location</h3>
-                <p>Sangamner Taluka, Ahilyanagar District, Maharashtra.</p>
+                <div class="floating-card">
+                    <span>🌾</span>
+                    <div>
+                        <strong>Grow Smart</strong>
+                        <small>Farm Better, Live Better</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT / QUICK INFORMATION -->
+        <section class="quick-info" id="about">
+            <div class="section-heading">
+                <span class="tag">ABOUT OUR REGION</span>
+                <h2>Agriculture of <span>Sangamner</span></h2>
+                <p>Local agricultural knowledge for a better farming future.</p>
             </div>
 
-            <div class="info-card">
-                <span>🌱</span>
-                <h3>Major Crops</h3>
-                <p>Jowar, Bajra, Onion, Tomato, Wheat and Sugarcane.</p>
+            <div class="info-grid">
+                <div class="info-card">
+                    <span>📍</span>
+                    <h3>Our Location</h3>
+                    <p>Sangamner Taluka, Ahilyanagar District, Maharashtra.</p>
+                </div>
+
+                <div class="info-card">
+                    <span>🌱</span>
+                    <h3>Major Crops</h3>
+                    <p>Jowar, Bajra, Onion, Tomato, Wheat and Sugarcane.</p>
+                </div>
+
+                <div class="info-card">
+                    <span>💧</span>
+                    <h3>Water Management</h3>
+                    <p>Explore irrigation techniques and water conservation.</p>
+                </div>
+
+                <div class="info-card">
+                    <span>🚜</span>
+                    <h3>Smart Farming</h3>
+                    <p>Learn modern farming practices and technologies.</p>
+                </div>
             </div>
+        </section>
 
-            <div class="info-card">
-                <span>💧</span>
-                <h3>Water Management</h3>
-                <p>Explore irrigation techniques and water conservation.</p>
-            </div>
-
-            <div class="info-card">
-                <span>🚜</span>
-                <h3>Smart Farming</h3>
-                <p>Learn modern farming practices and technologies.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- PHASE 2: DASHBOARD -->
-    <section class="dashboard-section" id="dashboard">
-        <div class="section-heading">
-            <span class="section-tag">LOCAL AGRICULTURE</span>
-            <h2>Sangamner Agriculture Dashboard</h2>
-            <p>
-                Understand local farming conditions, important crops and
-                water-management practices in Sangamner.
-            </p>
-        </div>
-
-        <div class="dashboard-grid">
-            <div class="dashboard-card">
-                <div class="dashboard-icon">📍</div>
-                <h3>Our Location</h3>
-                <p><strong>Sangamner Taluka</strong></p>
-                <p>Ahilyanagar District, Maharashtra</p>
-                <span class="dashboard-label">Local Agriculture</span>
-            </div>
-
-            <div class="dashboard-card">
-                <div class="dashboard-icon">🌾</div>
-                <h3>Major Crops</h3>
-                <p>Jowar, Bajra, Wheat, Maize, Gram, Onion and Tomato.</p>
-                <span class="dashboard-label">Crop Information</span>
-            </div>
-
-            <div class="dashboard-card">
-                <div class="dashboard-icon">💧</div>
-                <h3>Water Management</h3>
-                <p>Rainfall-dependent farming, wells, canal irrigation and lift irrigation are important locally.</p>
-                <span class="dashboard-label">Save Every Drop</span>
-            </div>
-
-            <div class="dashboard-card">
-                <div class="dashboard-icon">🌱</div>
-                <h3>Soil Awareness</h3>
-                <p>Soil conditions can vary across the region. Test your field soil before choosing inputs.</p>
-                <span class="dashboard-label">Know Your Soil</span>
-            </div>
-        </div>
-
-        <div class="local-info">
-            <div class="local-info-text">
-                <span class="section-tag">FARM SMARTER</span>
-                <h2>Understand Your Local Farming Conditions</h2>
+        <!-- PHASE 2: DASHBOARD -->
+        <section class="dashboard-section" id="dashboard">
+            <div class="section-heading">
+                <span class="section-tag">LOCAL AGRICULTURE</span>
+                <h2>Sangamner Agriculture Dashboard</h2>
                 <p>
-                    Sangamner agriculture includes food grains, pulses,
-                    oilseeds, vegetables and fruit crops. Farming decisions
-                    should consider rainfall, soil type, water availability
-                    and the season.
-                </p>
-                <p>
-                    Before selecting a crop, check local conditions and
-                    consult your agriculture officer or Krishi Vigyan Kendra.
+                    Understand local farming conditions, important crops and
+                    water-management practices in Sangamner.
                 </p>
             </div>
 
-            <div class="local-info-list">
-                <h3>Important Farming Practices</h3>
-                <ul>
-                    <li>🌿 Use soil testing to plan fertilizers.</li>
-                    <li>💧 Prefer efficient irrigation methods where suitable.</li>
-                    <li>🌾 Select crops according to season and water availability.</li>
-                    <li>🐛 Monitor crops regularly for pests and diseases.</li>
-                    <li>♻️ Use crop residues and organic matter responsibly.</li>
-                </ul>
-            </div>
-        </div>
-    </section>
+            <div class="dashboard-grid">
+                <div class="dashboard-card">
+                    <div class="dashboard-icon">📍</div>
+                    <h3>Our Location</h3>
+                    <p><strong>Sangamner Taluka</strong></p>
+                    <p>Ahilyanagar District, Maharashtra</p>
+                    <span class="dashboard-label">Local Agriculture</span>
+                </div>
 
-    <!-- SERVICES -->
-    <section class="services" id="services">
-        <div class="section-heading">
-            <span class="tag">WHAT WE OFFER</span>
-            <h2>Explore Our <span>Services</span></h2>
-            <p>Everything farmers need, available on one platform.</p>
-        </div>
+                <div class="dashboard-card">
+                    <div class="dashboard-icon">🌾</div>
+                    <h3>Major Crops</h3>
+                    <p>Jowar, Bajra, Wheat, Maize, Gram, Onion and Tomato.</p>
+                    <span class="dashboard-label">Crop Information</span>
+                </div>
 
-        <div class="service-grid">
-            <a href="#crops" class="service-card">
-                <span>🌾</span>
-                <h3>Crop Information</h3>
-                <p>Explore crops, seasons and cultivation guidance.</p>
-                <b>Explore →</b>
-            </a>
+                <div class="dashboard-card">
+                    <div class="dashboard-icon">💧</div>
+                    <h3>Water Management</h3>
+                    <p>Rainfall-dependent farming, wells, canal irrigation and lift irrigation are important locally.
+                    </p>
+                    <span class="dashboard-label">Save Every Drop</span>
+                </div>
 
-            <a href="#dashboard" class="service-card">
-                <span>🤖</span>
-                <h3>Smart Crop Advisor</h3>
-                <p>Find crop suggestions based on farming conditions.</p>
-                <b>Explore →</b>
-            </a>
-
-            <a href="#crop-library" class="service-card">
-                <span>📊</span>
-                <h3>Market Prices</h3>
-                <p>Explore agricultural market information.</p>
-                <b>Explore →</b>
-            </a>
-
-            <a href="#crop-library" class="service-card">
-                <span>🏛️</span>
-                <h3>Government Schemes</h3>
-                <p>Discover agricultural schemes and support.</p>
-                <b>Explore →</b>
-            </a>
-
-            <a href="#crop-library" class="service-card">
-                <span>🍃</span>
-                <h3>Plant Health Guide</h3>
-                <p>Learn about crop diseases and prevention.</p>
-                <b>Explore →</b>
-            </a>
-
-            <a href="#crop-library" class="service-card">
-                <span>🎓</span>
-                <h3>Farming Academy</h3>
-                <p>Learn modern and sustainable farming techniques.</p>
-                <b>Explore →</b>
-            </a>
-        </div>
-    </section>
-
-    <!-- FEATURED CROPS -->
-    <section class="featured-crops" id="crops">
-        <div class="section-heading">
-            <span class="tag">LOCAL AGRICULTURE</span>
-            <h2>Popular Crops of <span>Sangamner</span></h2>
-            <p>Explore important crops and agricultural products.</p>
-        </div>
-
-        <div class="crop-grid">
-            <div class="crop-card">
-                <img src="https://images.unsplash.com/photo-1592841200221-a6898f307baa?w=600" alt="Tomatoes">
-                <div><h3>Tomato</h3><p>टोमॅटो</p></div>
+                <div class="dashboard-card">
+                    <div class="dashboard-icon">🌱</div>
+                    <h3>Soil Awareness</h3>
+                    <p>Soil conditions can vary across the region. Test your field soil before choosing inputs.</p>
+                    <span class="dashboard-label">Know Your Soil</span>
+                </div>
             </div>
 
-            <div class="crop-card">
-                <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=600" alt="Potato">
-                <div><h3>Potato</h3><p>बटाटा</p></div>
+            <div class="local-info">
+                <div class="local-info-text">
+                    <span class="section-tag">FARM SMARTER</span>
+                    <h2>Understand Your Local Farming Conditions</h2>
+                    <p>
+                        Sangamner agriculture includes food grains, pulses,
+                        oilseeds, vegetables and fruit crops. Farming decisions
+                        should consider rainfall, soil type, water availability
+                        and the season.
+                    </p>
+                    <p>
+                        Before selecting a crop, check local conditions and
+                        consult your agriculture officer or Krishi Vigyan Kendra.
+                    </p>
+                </div>
+
+                <div class="local-info-list">
+                    <h3>Important Farming Practices</h3>
+                    <ul>
+                        <li>🌿 Use soil testing to plan fertilizers.</li>
+                        <li>💧 Prefer efficient irrigation methods where suitable.</li>
+                        <li>🌾 Select crops according to season and water availability.</li>
+                        <li>🐛 Monitor crops regularly for pests and diseases.</li>
+                        <li>♻️ Use crop residues and organic matter responsibly.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Smart Crop Advisor -->
+        <section id="crop-advisor" class="crop-advisor section-padding">
+            <div class="section-heading">
+                <h2>Smart Crop Advisor</h2>
+                <p>Find preliminary crop options based on your farm conditions.</p>
             </div>
 
-            <div class="crop-card">
-                <img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=600" alt="Wheat">
-                <div><h3>Wheat</h3><p>गहू</p></div>
+            <div class="advisor-container">
+                <form id="advisorForm" class="advisor-form">
+
+                    <div class="form-group">
+                        <label for="advisorSeason">Select Farming Season</label>
+                        <select id="advisorSeason" required>
+                            <option value="">Choose season</option>
+                            <option value="kharif">Kharif (Monsoon)</option>
+                            <option value="rabi">Rabi (Winter)</option>
+                            <option value="summer">Summer</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="advisorSoil">Select Soil Type</label>
+                        <select id="advisorSoil" required>
+                            <option value="">Choose soil type</option>
+                            <option value="black">Black Soil</option>
+                            <option value="medium">Medium Soil</option>
+                            <option value="light">Light Soil</option>
+                            <option value="unknown">Not Sure</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="advisorWater">Water Availability</label>
+                        <select id="advisorWater" required>
+                            <option value="">Choose water availability</option>
+                            <option value="low">Low</option>
+                            <option value="moderate">Moderate</option>
+                            <option value="good">Good / Assured Irrigation</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="advisor-btn">
+                        Get Crop Suggestions
+                    </button>
+                </form>
+
+                <div id="advisorResults" class="advisor-results" aria-live="polite">
+                    <h3>Your Crop Suggestions</h3>
+                    <p>Select your farm conditions and click the button to view suggestions.</p>
+                </div>
             </div>
 
-            <div class="crop-card">
-                <img src="https://static.wixstatic.com/media/93ece1_76a37dacbf884d93aa8675e92dfe8b6b~mv2.jpg/v1/fill/w_605%2Ch_448%2Cal_c%2Cq_80%2Cenc_avif%2Cquality_auto/93ece1_76a37dacbf884d93aa8675e92dfe8b6b~mv2.jpg?utm_source=chatgpt.com" alt="Grapes">
-                <div><h3>Grapes</h3><p>द्राक्षे</p></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- PHASE 3: CROP LIBRARY -->
-    <section class="crop-library" id="crop-library">
-        <div class="section-heading">
-            <span class="section-tag">EXPLORE CROPS</span>
-            <h2>Crop Knowledge Library</h2>
-            <p>
-                Explore crops commonly grown in and around Sangamner.
-                Learn about seasons, soil and irrigation requirements.
+            <p class="advisor-note">
+                Note: These are preliminary educational suggestions based on simple rules.
+                Actual crop selection depends on local rainfall, soil testing, crop variety,
+                sowing time and irrigation. Please confirm with KVK Pravara or a local
+                agriculture officer before making farming decisions.
             </p>
+        </section>
+
+        <!-- PHASE 5: PLANT HEALTH GUIDE -->
+        <section id="plant-health" class="plant-health-modal" hidden>
+            <div class="plant-health-content">
+
+                <button type="button" id="closePlantHealth" class="close-health">
+                    &times;
+                </button>
+
+                <div class="section-heading">
+                    <h2>Plant Health Guide</h2>
+                    <p>Learn about common crop diseases, symptoms and prevention.</p>
+                </div>
+
+                <div class="health-search">
+                    <input type="text" id="healthSearch" placeholder="Search crop or disease...">
+                </div>
+
+                <div class="health-filters">
+                    <button type="button" class="health-filter active" data-filter="all">
+                        All
+                    </button>
+
+                    <button type="button" class="health-filter" data-filter="Tomato">
+                        Tomato
+                    </button>
+
+                    <button type="button" class="health-filter" data-filter="Grapes">
+                        Grapes
+                    </button>
+
+                    <button type="button" class="health-filter" data-filter="Onion">
+                        Onion
+                    </button>
+
+                    <button type="button" class="health-filter" data-filter="Wheat">
+                        Wheat
+                    </button>
+
+                    <button type="button" class="health-filter" data-filter="Gram">
+                        Gram
+                    </button>
+                </div>
+
+                <div class="health-grid" id="healthGrid">
+
+                    <!-- Tomato Disease -->
+                    <div class="health-card" data-crop="Tomato">
+
+                        <img src="https://blogs.cornell.edu/livegpath/files/2021/02/early_blight_leafcux1200.jpg"
+                            alt="Tomato early blight symptoms" class="disease-image">
+                        <div class="health-card-content">
+                            <span class="crop-tag">Tomato</span>
+                            <h3>Early Blight</h3>
+                            <p><strong>Symptoms:</strong> Brown spots with circular rings on older leaves. Leaves may
+                                turn
+                                yellow and dry.</p>
+                            <p><strong>Prevention:</strong> Remove infected leaves, avoid overhead watering, maintain
+                                plant
+                                spacing and rotate crops.</p>
+                        </div>
+                    </div>
+
+                    <!-- Grapes Disease -->
+                    <div class="health-card" data-crop="Grapes">
+
+                        <img src="https://www.koppertus.com/content/_processed_/a/1/csm_Disease_-_powdery_mildew_-_grapes_-_Stock_images_83463d130d.jpg"
+                            alt="Grape powdery mildew symptoms" class="disease-image">
+                        <div class="health-card-content">
+                            <span class="crop-tag">Grapes</span>
+                            <h3>Powdery Mildew</h3>
+                            <p><strong>Symptoms:</strong> White or grey powder-like growth on leaves, shoots and
+                                sometimes
+                                berries.</p>
+                            <p><strong>Prevention:</strong> Maintain good air circulation, manage canopy growth and
+                                regularly inspect vines.</p>
+                        </div>
+                    </div>
+
+                    <!-- Onion Disease -->
+                    <div class="health-card" data-crop="Onion">
+
+                        <img src="https://farmkart.com/cdn/shop/t/20/assets/fk-disease-onion-purple-blotch.webp?v=59334212594925958011779453100"
+                            alt="Onion purple blotch symptoms" class="disease-image">
+                        <div class="health-card-content">
+                            <span class="crop-tag">Onion</span>
+                            <h3>Purple Blotch</h3>
+                            <p><strong>Symptoms:</strong> Small water-soaked spots that develop into purple or brown
+                                lesions
+                                on leaves.</p>
+                            <p><strong>Prevention:</strong> Use healthy planting material, maintain field sanitation and
+                                avoid excessive leaf wetness.</p>
+                        </div>
+                    </div>
+
+                    <!-- Wheat Disease -->
+                    <div class="health-card" data-crop="Wheat">
+                        <img src="https://www.agromanual.cz/data/web/clanky/_2018/hanzalova_4_2018_rzi_obilnin/1.jpg"
+                            alt="Wheat rust symptoms" class="disease-image">
+                        <div class="health-card-content">
+                            <span class="crop-tag">Wheat</span>
+                            <h3>Wheat Rust</h3>
+                            <p><strong>Symptoms:</strong> Yellow, orange or brown rust-like pustules on leaves or stems,
+                                depending on the rust type.</p>
+                            <p><strong>Prevention:</strong> Grow locally recommended resistant varieties, monitor fields
+                                and
+                                remove volunteer wheat plants.</p>
+                        </div>
+                    </div>
+
+                    <!-- Gram Disease -->
+                    <div class="health-card" data-crop="Gram">
+                        <img src="https://bugwoodcloud.org/images/1536x1024/5626924.jpg"
+                            alt="Gram Fusarium wilt symptoms" class="disease-image">
+                        <div class="health-card-content">
+                            <span class="crop-tag">Gram</span>
+                            <h3>Fusarium Wilt</h3>
+                            <p><strong>Symptoms:</strong> Yellowing, drooping and drying of plants, sometimes affecting
+                                one
+                                side first.</p>
+                            <p><strong>Prevention:</strong> Use disease-free seed, resistant varieties and crop rotation
+                                with suitable non-host crops.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <p id="noHealthMessage" class="no-health-message" hidden>
+                    No matching crop or disease found.
+                </p>
+
+
+
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="services" id="services">
+            <div class="section-heading">
+                <span class="tag">WHAT WE OFFER</span>
+                <h2>Explore Our <span>Services</span></h2>
+                <p>Everything farmers need, available on one platform.</p>
+            </div>
+
+            <div class="service-grid">
+                <a href="#crops" class="service-card">
+                    <span>🌾</span>
+                    <h3>Crop Information</h3>
+                    <p>Explore crops, seasons and cultivation guidance.</p>
+                    <b>Explore →</b>
+                </a>
+
+                <a href="#dashboard" class="service-card">
+                    <span>🤖</span>
+                    <h3>Smart Crop Advisor</h3>
+                    <p>Find crop suggestions based on farming conditions.</p>
+                    <b>Explore →</b>
+                </a>
+
+                <a href="#crop-library" class="service-card">
+                    <span>📊</span>
+                    <h3>Market Prices</h3>
+                    <p>Explore agricultural market information.</p>
+                    <b>Explore →</b>
+                </a>
+
+                <a href="#crop-library" class="service-card">
+                    <span>🏛️</span>
+                    <h3>Government Schemes</h3>
+                    <p>Discover agricultural schemes and support.</p>
+                    <b>Explore →</b>
+                </a>
+
+                <a href="#crop-library" class="service-card">
+                    <span>🍃</span>
+                    <h3>Plant Health Guide</h3>
+                    <p>Learn about crop diseases and prevention.</p>
+                    <b>Explore →</b>
+                </a>
+
+                <a href="#crop-library" class="service-card">
+                    <span>🎓</span>
+                    <h3>Farming Academy</h3>
+                    <p>Learn modern and sustainable farming techniques.</p>
+                    <b>Explore →</b>
+                </a>
+            </div>
+        </section>
+
+        <!-- FEATURED CROPS -->
+        <section class="featured-crops" id="crops">
+            <div class="section-heading">
+                <span class="tag">LOCAL AGRICULTURE</span>
+                <h2>Popular Crops of <span>Sangamner</span></h2>
+                <p>Explore important crops and agricultural products.</p>
+            </div>
+
+            <div class="crop-grid">
+                <div class="crop-card">
+                    <img src="https://images.unsplash.com/photo-1592841200221-a6898f307baa?w=600" alt="Tomatoes">
+                    <div>
+                        <h3>Tomato</h3>
+                        <p>टोमॅटो</p>
+                    </div>
+                </div>
+
+                <div class="crop-card">
+                    <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=600" alt="Potato">
+                    <div>
+                        <h3>Potato</h3>
+                        <p>बटाटा</p>
+                    </div>
+                </div>
+
+                <div class="crop-card">
+                    <img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=600" alt="Wheat">
+                    <div>
+                        <h3>Wheat</h3>
+                        <p>गहू</p>
+                    </div>
+                </div>
+
+                <div class="crop-card">
+                    <img src="https://static.wixstatic.com/media/93ece1_76a37dacbf884d93aa8675e92dfe8b6b~mv2.jpg/v1/fill/w_605%2Ch_448%2Cal_c%2Cq_80%2Cenc_avif%2Cquality_auto/93ece1_76a37dacbf884d93aa8675e92dfe8b6b~mv2.jpg?utm_source=chatgpt.com"
+                        alt="Grapes">
+                    <div>
+                        <h3>Grapes</h3>
+                        <p>द्राक्षे</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+        <!-- PHASE 3: CROP LIBRARY -->
+        <section class="crop-library" id="crop-library">
+            <div class="section-heading">
+                <span class="section-tag">EXPLORE CROPS</span>
+                <h2>Crop Knowledge Library</h2>
+                <p>
+                    Explore crops commonly grown in and around Sangamner.
+                    Learn about seasons, soil and irrigation requirements.
+                </p>
+            </div>
+
+            <div class="crop-search">
+                <input type="text" id="cropSearch" placeholder="Search crops... e.g. Wheat, Tomato, Onion"
+                    aria-label="Search crops">
+            </div>
+
+            <div class="crop-filters">
+                <button type="button" class="filter-btn active" data-filter="all">All Crops</button>
+                <button type="button" class="filter-btn" data-filter="kharif">Kharif</button>
+                <button type="button" class="filter-btn" data-filter="rabi">Rabi</button>
+                <button type="button" class="filter-btn" data-filter="vegetable">Vegetables</button>
+                <button type="button" class="filter-btn" data-filter="fruit">Fruits</button>
+            </div>
+
+            <div class="crop-grid" id="cropGrid">
+                <div class="crop-card" data-category="kharif" data-name="jowar sorghum">
+                    <div class="crop-emoji">🌾</div>
+                    <div class="crop-card-content">
+                        <span class="crop-category">Kharif / Rabi</span>
+                        <h3>Jowar (Sorghum)</h3>
+                        <p>A cereal crop grown in rainfed and irrigated farming systems.</p>
+                        <p><strong>Soil:</strong> Well-drained soils; suitable varieties depend on local conditions.</p>
+                        <p><strong>Water:</strong> Rainfall or supplementary irrigation as needed.</p>
+                        <p><strong>Season:</strong> Kharif and Rabi, depending on variety and local practice.</p>
+                    </div>
+                </div>
+
+                <div class="crop-card" data-category="rabi" data-name="wheat">
+                    <div class="crop-emoji">🌿</div>
+                    <div class="crop-card-content">
+                        <span class="crop-category">Rabi</span>
+                        <h3>Wheat</h3>
+                        <p>An important winter cereal crop.</p>
+                        <p><strong>Soil:</strong> Fertile, well-drained loamy soil.</p>
+                        <p><strong>Water:</strong> Timely irrigation is important, especially at critical growth stages.
+                        </p>
+                        <p><strong>Season:</strong> Rabi; sowing period depends on local conditions.</p>
+                    </div>
+                </div>
+
+                <div class="crop-card" data-category="kharif" data-name="bajra pearl millet">
+                    <div class="crop-emoji">🌾</div>
+                    <div class="crop-card-content">
+                        <span class="crop-category">Kharif</span>
+                        <h3>Bajra (Pearl Millet)</h3>
+                        <p>A drought-tolerant cereal suitable for relatively dry areas.</p>
+                        <p><strong>Soil:</strong> Well-drained sandy loam to loamy soils.</p>
+                        <p><strong>Water:</strong> Mainly rainfall; avoid waterlogging.</p>
+                        <p><strong>Season:</strong> Mainly Kharif.</p>
+                    </div>
+                </div>
+
+                <div class="crop-card" data-category="vegetable" data-name="tomato">
+                    <div class="crop-emoji">🍅</div>
+                    <div class="crop-card-content">
+                        <span class="crop-category">Vegetable</span>
+                        <h3>Tomato</h3>
+                        <p>A popular vegetable crop with fresh-market demand.</p>
+                        <p><strong>Soil:</strong> Well-drained fertile loamy soil.</p>
+                        <p><strong>Water:</strong> Regular, controlled irrigation; avoid waterlogging.</p>
+                        <p><strong>Season:</strong> Multiple planting windows, depending on climate and variety.</p>
+                    </div>
+                </div>
+
+                <div class="crop-card" data-category="vegetable" data-name="onion">
+                    <div class="crop-emoji">🧅</div>
+                    <div class="crop-card-content">
+                        <span class="crop-category">Vegetable</span>
+                        <h3>Onion</h3>
+                        <p>An important commercial vegetable crop.</p>
+                        <p><strong>Soil:</strong> Loose, fertile and well-drained soil.</p>
+                        <p><strong>Water:</strong> Light and timely irrigation; reduce watering near maturity as
+                            advised.</p>
+                        <p><strong>Season:</strong> Different seasons are possible in Maharashtra.</p>
+                    </div>
+                </div>
+
+                <div class="crop-card" data-category="rabi" data-name="gram chickpea">
+                    <div class="crop-emoji">🌱</div>
+                    <div class="crop-card-content">
+                        <span class="crop-category">Rabi</span>
+                        <h3>Gram (Chickpea)</h3>
+                        <p>A pulse crop that can support soil fertility through nitrogen fixation.</p>
+                        <p><strong>Soil:</strong> Well-drained loamy to black soils.</p>
+                        <p><strong>Water:</strong> Usually limited irrigation; avoid excess moisture.</p>
+                        <p><strong>Season:</strong> Rabi.</p>
+                    </div>
+                </div>
+
+                <div class="crop-card" data-category="fruit" data-name="pomegranate anar">
+                    <div class="crop-emoji">🍎</div>
+                    <div class="crop-card-content">
+                        <span class="crop-category">Fruit</span>
+                        <h3>Pomegranate</h3>
+                        <p>A commercial fruit crop grown in parts of Maharashtra.</p>
+                        <p><strong>Soil:</strong> Deep, well-drained soil.</p>
+                        <p><strong>Water:</strong> Controlled irrigation; avoid water stagnation.</p>
+                        <p><strong>Season:</strong> Orchard crop; management depends on the chosen bahar.</p>
+                    </div>
+                </div>
+
+                <div class="crop-card" data-category="fruit" data-name="grapes">
+                    <div class="crop-emoji">🍇</div>
+                    <div class="crop-card-content">
+                        <span class="crop-category">Fruit</span>
+                        <h3>Grapes</h3>
+                        <p>A horticultural crop requiring careful canopy and water management.</p>
+                        <p><strong>Soil:</strong> Deep, well-drained soil.</p>
+                        <p><strong>Water:</strong> Irrigation scheduling should match growth stage and soil moisture.
+                        </p>
+                        <p><strong>Season:</strong> Orchard crop with region-specific management.</p>
+                    </div>
+                </div>
+            </div>
+
+            <p id="noCropMessage" class="no-crops" hidden>
+                No crops found. Try another crop name or category.
+            </p>
+
+            <p class="crop-note">
+                Note: This is general educational information. Crop variety,
+                sowing dates, fertilizer and irrigation decisions should be
+                based on local recommendations and soil-test results.
+            </p>
+        </section>
+    </main>
+
+
+
+    <!-- FOOTER -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div>
+                <h2>🌱 KrushiMitra</h2>
+                <p>Your digital partner for smarter agriculture.</p>
+            </div>
+
+            <div>
+                <h3>Location</h3>
+                <p>Sangamner, Maharashtra, India</p>
+            </div>
+
+            <div>
+                <h3>Explore</h3>
+                <a href="#services">Our Services</a>
+                <a href="#crops">Crop Information</a>
+            </div>
         </div>
 
-        <div class="crop-search">
-            <input type="text" id="cropSearch"
-                   placeholder="Search crops... e.g. Wheat, Tomato, Onion"
-                   aria-label="Search crops">
-        </div>
+        <p class="copyright">© 2026 KrushiMitra. Built for Sangamner farmers.</p>
+    </footer>
 
-        <div class="crop-filters">
-            <button type="button" class="filter-btn active" data-filter="all">All Crops</button>
-            <button type="button" class="filter-btn" data-filter="kharif">Kharif</button>
-            <button type="button" class="filter-btn" data-filter="rabi">Rabi</button>
-            <button type="button" class="filter-btn" data-filter="vegetable">Vegetables</button>
-            <button type="button" class="filter-btn" data-filter="fruit">Fruits</button>
-        </div>
-
-        <div class="crop-grid" id="cropGrid">
-            <div class="crop-card" data-category="kharif" data-name="jowar sorghum">
-                <div class="crop-emoji">🌾</div>
-                <div class="crop-card-content">
-                    <span class="crop-category">Kharif / Rabi</span>
-                    <h3>Jowar (Sorghum)</h3>
-                    <p>A cereal crop grown in rainfed and irrigated farming systems.</p>
-                    <p><strong>Soil:</strong> Well-drained soils; suitable varieties depend on local conditions.</p>
-                    <p><strong>Water:</strong> Rainfall or supplementary irrigation as needed.</p>
-                    <p><strong>Season:</strong> Kharif and Rabi, depending on variety and local practice.</p>
-                </div>
-            </div>
-
-            <div class="crop-card" data-category="rabi" data-name="wheat">
-                <div class="crop-emoji">🌿</div>
-                <div class="crop-card-content">
-                    <span class="crop-category">Rabi</span>
-                    <h3>Wheat</h3>
-                    <p>An important winter cereal crop.</p>
-                    <p><strong>Soil:</strong> Fertile, well-drained loamy soil.</p>
-                    <p><strong>Water:</strong> Timely irrigation is important, especially at critical growth stages.</p>
-                    <p><strong>Season:</strong> Rabi; sowing period depends on local conditions.</p>
-                </div>
-            </div>
-
-            <div class="crop-card" data-category="kharif" data-name="bajra pearl millet">
-                <div class="crop-emoji">🌾</div>
-                <div class="crop-card-content">
-                    <span class="crop-category">Kharif</span>
-                    <h3>Bajra (Pearl Millet)</h3>
-                    <p>A drought-tolerant cereal suitable for relatively dry areas.</p>
-                    <p><strong>Soil:</strong> Well-drained sandy loam to loamy soils.</p>
-                    <p><strong>Water:</strong> Mainly rainfall; avoid waterlogging.</p>
-                    <p><strong>Season:</strong> Mainly Kharif.</p>
-                </div>
-            </div>
-
-            <div class="crop-card" data-category="vegetable" data-name="tomato">
-                <div class="crop-emoji">🍅</div>
-                <div class="crop-card-content">
-                    <span class="crop-category">Vegetable</span>
-                    <h3>Tomato</h3>
-                    <p>A popular vegetable crop with fresh-market demand.</p>
-                    <p><strong>Soil:</strong> Well-drained fertile loamy soil.</p>
-                    <p><strong>Water:</strong> Regular, controlled irrigation; avoid waterlogging.</p>
-                    <p><strong>Season:</strong> Multiple planting windows, depending on climate and variety.</p>
-                </div>
-            </div>
-
-            <div class="crop-card" data-category="vegetable" data-name="onion">
-                <div class="crop-emoji">🧅</div>
-                <div class="crop-card-content">
-                    <span class="crop-category">Vegetable</span>
-                    <h3>Onion</h3>
-                    <p>An important commercial vegetable crop.</p>
-                    <p><strong>Soil:</strong> Loose, fertile and well-drained soil.</p>
-                    <p><strong>Water:</strong> Light and timely irrigation; reduce watering near maturity as advised.</p>
-                    <p><strong>Season:</strong> Different seasons are possible in Maharashtra.</p>
-                </div>
-            </div>
-
-            <div class="crop-card" data-category="rabi" data-name="gram chickpea">
-                <div class="crop-emoji">🌱</div>
-                <div class="crop-card-content">
-                    <span class="crop-category">Rabi</span>
-                    <h3>Gram (Chickpea)</h3>
-                    <p>A pulse crop that can support soil fertility through nitrogen fixation.</p>
-                    <p><strong>Soil:</strong> Well-drained loamy to black soils.</p>
-                    <p><strong>Water:</strong> Usually limited irrigation; avoid excess moisture.</p>
-                    <p><strong>Season:</strong> Rabi.</p>
-                </div>
-            </div>
-
-            <div class="crop-card" data-category="fruit" data-name="pomegranate anar">
-                <div class="crop-emoji">🍎</div>
-                <div class="crop-card-content">
-                    <span class="crop-category">Fruit</span>
-                    <h3>Pomegranate</h3>
-                    <p>A commercial fruit crop grown in parts of Maharashtra.</p>
-                    <p><strong>Soil:</strong> Deep, well-drained soil.</p>
-                    <p><strong>Water:</strong> Controlled irrigation; avoid water stagnation.</p>
-                    <p><strong>Season:</strong> Orchard crop; management depends on the chosen bahar.</p>
-                </div>
-            </div>
-
-            <div class="crop-card" data-category="fruit" data-name="grapes">
-                <div class="crop-emoji">🍇</div>
-                <div class="crop-card-content">
-                    <span class="crop-category">Fruit</span>
-                    <h3>Grapes</h3>
-                    <p>A horticultural crop requiring careful canopy and water management.</p>
-                    <p><strong>Soil:</strong> Deep, well-drained soil.</p>
-                    <p><strong>Water:</strong> Irrigation scheduling should match growth stage and soil moisture.</p>
-                    <p><strong>Season:</strong> Orchard crop with region-specific management.</p>
-                </div>
-            </div>
-        </div>
-
-        <p id="noCropMessage" class="no-crops" hidden>
-            No crops found. Try another crop name or category.
-        </p>
-
-        <p class="crop-note">
-            Note: This is general educational information. Crop variety,
-            sowing dates, fertilizer and irrigation decisions should be
-            based on local recommendations and soil-test results.
-        </p>
-    </section>
-</main>
-
-<!-- FOOTER -->
-<footer id="contact">
-    <div class="footer-content">
-        <div>
-            <h2>🌱 KrushiMitra</h2>
-            <p>Your digital partner for smarter agriculture.</p>
-        </div>
-
-        <div>
-            <h3>Location</h3>
-            <p>Sangamner, Maharashtra, India</p>
-        </div>
-
-        <div>
-            <h3>Explore</h3>
-            <a href="#services">Our Services</a>
-            <a href="#crops">Crop Information</a>
-        </div>
-    </div>
-
-    <p class="copyright">© 2026 KrushiMitra. Built for Sangamner farmers.</p>
-</footer>
-
-<script src="js/script.js"></script>
+    <script src="js/script.js"></script>
 </body>
+
 </html>
